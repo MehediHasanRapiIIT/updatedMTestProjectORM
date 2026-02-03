@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="microcube.testproject_enhanced-api" />
+        <module name="microcube.testproject_enhanced-provider" />
+        <module name="microcube.testproject_enhanced-service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="microcube.testproject_enhanced" options="-parameters" />
+      <module name="microcube.testproject_enhanced-api" options="-parameters" />
+      <module name="microcube.testproject_enhanced-provider" options="-parameters" />
+      <module name="microcube.testproject_enhanced-service" options="-parameters" />
+    </option>
+  </component>
+</project>

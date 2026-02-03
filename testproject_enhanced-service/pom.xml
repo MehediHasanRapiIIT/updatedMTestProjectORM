@@ -1,0 +1,44 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.leads.microcube.testproject</groupId>
+        <artifactId>microcube.testproject_enhanced</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>microcube.testproject_enhanced-service</artifactId>
+    <packaging>jar</packaging>
+    <name>testproject_enhanced-service</name>
+
+    <dependencies>
+        <!-- Microcube -->
+        <dependency>
+            <groupId>com.leads.microcube</groupId>
+            <artifactId>microcube.core-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.leads.microcube.testproject</groupId>
+            <artifactId>microcube.testproject_enhanced-api</artifactId>
+        </dependency>
+
+        <!-- Spring Boot-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <!-- Testing -->
+        <dependency>
+            <groupId>com.leads.microcube</groupId>
+            <artifactId>microcube.test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
